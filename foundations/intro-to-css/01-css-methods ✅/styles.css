@@ -1,3 +1,9 @@
+* {
+    margin: 0vh;
+    padding: 0vh;
+}
+
+
 div {
     color: white;
     background-color: red;   
