@@ -73,21 +73,16 @@ button.cancel {
 }
 
 
-.container {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
 
 .header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   font-size: 18px;
   font-weight: bold;
+  margin-bottom: 8px;
 }
 
-.button-container {
-  display: flex;
-  margin-top: 8px;
-  gap: 6px;
+.text {
+  margin-bottom: 16px;
 }
